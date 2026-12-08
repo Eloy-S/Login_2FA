@@ -1,0 +1,270 @@
+/* CSS Document */
+#Guardar {
+	background: url('img/departamentos.jpg') no-repeat;
+	border: none;
+	width: 36px;
+	height: 36px;
+}
+
+input, textarea, select {
+	padding: 4px;
+	font: bold 13px Arial, Helvetica, sans-serif;
+	border: 1px solid #f38002;
+	background: url(../img/bgInput.gif) repeat-x #fafafa;
+}
+
+input:focus, textarea:focus, input:active, textarea:active, .inputFocus {
+	background: url(../img/bgInputF.gif) repeat-x #fafef6;
+	border-color: #c8e503;
+	color: #000;
+}
+
+input, textarea, select {
+	border: 1px solid #8ba3d1;
+}
+
+.overtext { /* este es el css que se esta ejecutando. */
+	background: url(../img/bgpInputCeleste.gif) repeat-x #fafef6;
+	border-color: #003a6c;
+	color: #000;
+}
+
+.outtext {
+	padding: 4px;
+	font: bold 13px Arial, Helvetica, sans-serif;
+	background: url(../img/bgInput.gif) repeat-x #fafafa;
+}
+
+.parte {
+	clear: left;
+	margin-top: 5px;
+	min-height: 35px;
+	border-bottom: #CCCCCC solid 1px;
+	padding-bottom: 10px;
+	width: 400px;
+	margin-left: 15px;
+}
+
+.itemDatos {
+	clear: left;
+	margin-top: 5px;
+	min-height: 35px;
+	border-bottom: #CCCCCC solid 1px;
+	padding-bottom: 10px;
+	width: 450px;
+	margin-left: 40px;
+}
+
+.itemDatos label { display: block; padding: 2px; }
+.itemDatos input { width: 200px; }
+.itemDatos checkbox { width: 5px; }
+.itemDatos select { width: 210px; }
+.itemDatos textarea { width: 200px; }
+.itemDatos fieldset { border: none; display: inline; margin-right: 8px; padding: 4px 0; }
+
+.radio {
+	padding: 0;
+	border: 0;
+	background: none;
+	margin: 0;
+	vertical-align: middle;
+	width: auto !important;
+}
+
+.gen {
+	color: #555;
+	font: 70%/1.5 Verdana, 'Trebuchet MS', arial, sans-serif;
+}
+
+.even {
+	background: #ffffff;
+	padding-right: 0.5em;
+	padding-left: 0.5em;
+	padding-bottom: 0.1em;
+	margin: 0.1em;
+	vertical-align: middle;
+	padding-top: 0.1em;
+}
+
+.odd {
+	background: #eff1f1;
+	padding-right: 0.5em;
+	padding-left: 0.5em;
+	padding-bottom: 0.1em;
+	margin: 0.1em;
+	vertical-align: middle;
+	padding-top: 0.1em;
+}
+
+TABLE TR.odd {
+	background-color: #eff1f1;
+	text-align: left;
+	padding-right: 5px;
+	padding-left: 5px;
+	padding-bottom: 5px;
+	padding-top: 5px;
+	border-left: #fff 1px solid;
+	border-right: #fff 0px solid;
+	border-top: #fff 1px solid;
+	border-bottom: #fff 0px solid;
+}
+
+.fila {
+	background: #064479;
+	padding-right: 0.5em;
+	padding-left: 0.5em;
+	padding-bottom: 0.1em;
+	margin: 0.1em;
+	vertical-align: middle;
+	padding-top: 0.1em;
+}
+
+TABLE TR.fila {
+	background-color: #064479;
+	text-align: left;
+	padding-right: 5px;
+	padding-left: 5px;
+	padding-bottom: 5px;
+	padding-top: 5px;
+	border-left: #fff 1px solid;
+	border-right: #fff 0px solid;
+	border-top: #fff 1px solid;
+	border-bottom: #fff 0px solid;
+}
+
+.genCabecera {
+	color: #555;
+	font: 80%/1.5 Verdana, 'Trebuchet MS', arial, sans-serif;
+	text-align: left;
+}
+
+.gen2 {
+	color: #FFFFFF;
+	font: bold 13px Arial, Helvetica, sans-serif;
+	text-align: left;
+}
+
+.gen3 {
+	color: #000;
+	text-align: center;
+	font-size: 13px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+
+.gen4 {
+	color: #000;
+	text-align: center;
+	font-size: 10px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+
+/* Estilos añadidos para Login, Registro y 2FA */
+.auth-card {
+	max-width: 440px;
+	margin: 35px auto;
+	padding: 26px;
+	background: #ffffff;
+	border: 1px solid #d0d7de;
+	border-radius: 10px;
+	box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+	text-align: left;
+}
+
+.auth-card h2 {
+	margin-top: 0;
+	margin-bottom: 18px;
+	text-align: center;
+	font-size: 21px;
+	color: #0969da;
+}
+
+.auth-field {
+	margin-bottom: 14px;
+}
+
+.auth-field label {
+	display: block;
+	margin-bottom: 6px;
+	font-weight: 600;
+	font-size: 14px;
+}
+
+.auth-field input,
+.auth-field select {
+	width: 100%;
+	padding: 9px 11px;
+	border: 1px solid #b8c0c8;
+	border-radius: 6px;
+	box-sizing: border-box;
+	font-size: 14px;
+	background: #ffffff;
+}
+
+.auth-card .btn-primary {
+	display: inline-block;
+	width: 100%;
+	padding: 10px 16px;
+	background: #0969da;
+	color: #ffffff;
+	border: none;
+	border-radius: 6px;
+	font-size: 15px;
+	font-weight: 600;
+	cursor: pointer;
+	text-align: center;
+	text-decoration: none;
+	box-sizing: border-box;
+}
+
+.auth-card .btn-primary:hover {
+	background: #0550ae;
+}
+
+.auth-card .btn-registro {
+	display: inline-block;
+	width: 100%;
+	margin-top: 10px;
+	padding: 9px 14px;
+	background: #f6f8fa;
+	color: #0969da;
+	border: 1px solid #0969da;
+	border-radius: 6px;
+	font-size: 14px;
+	font-weight: 600;
+	text-align: center;
+	text-decoration: none;
+	box-sizing: border-box;
+}
+
+.auth-card .btn-registro:hover {
+	background: #eef4ff;
+}
+
+.auth-card .qr-box {
+	text-align: center;
+	padding: 16px;
+	margin: 16px 0;
+	background: #f6f8fa;
+	border: 1px dashed #8c959f;
+	border-radius: 8px;
+}
+
+.auth-card .msg-error {
+	background: #ffe6e6;
+	color: #990000;
+	border: 1px solid #cc0000;
+	border-radius: 6px;
+	padding: 10px;
+	margin-bottom: 14px;
+	font-size: 14px;
+}
+
+.auth-card .msg-exito {
+	background: #e6ffe6;
+	color: #006600;
+	border: 1px solid #009900;
+	border-radius: 6px;
+	padding: 10px;
+	margin-bottom: 14px;
+	font-size: 14px;
+}
